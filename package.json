@@ -4,8 +4,8 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "dev": "npx @tailwindcss/cli -i ./src/input.css -o ./style.css --watch",
-    "build": "npx @tailwindcss/cli -i ./src/input.css -o ./style.css --minify"
+    "dev": "node init && npx @tailwindcss/cli -i ./src/input.css -o ./style.css --watch",
+    "build": "node init && npx @tailwindcss/cli -i ./src/input.css -o ./style.css --minify"
   },
   "keywords": [],
   "author": "",
